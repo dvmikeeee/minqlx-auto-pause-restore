@@ -1,3 +1,6 @@
+# Copyright (C) 2026 dvmikeeee
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """auto_pause_restore — пауза на 5 минут при вылете игрока и восстановление
 его состояния по SteamID64 при возвращении.
 

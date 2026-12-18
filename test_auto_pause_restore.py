@@ -1,3 +1,6 @@
+# Copyright (C) 2026 dvmikeeee
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Лёгкий self-check плагина без реального QLDS/minqlx: подменяем minqlx
 заглушками и прогоняем сценарии disconnect/return/таймер/Appearance.
 
