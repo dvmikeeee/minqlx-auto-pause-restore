@@ -1,4 +1,4 @@
-# Copyright (C) 2026 dvmikeeee
+# Copyright (C) 2026 by mijkeeee
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """auto_pause_restore — пауза на 5 минут при вылете игрока и восстановление
